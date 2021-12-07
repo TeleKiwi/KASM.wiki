@@ -11,3 +11,9 @@ The currently implemented instructions are;
 **SW**
 
 **LDA**
+
+**ADD**
+
+**ADC**
+
+**SUB**
