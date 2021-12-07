@@ -1,5 +1,5 @@
 RAM is an assorted array of changable values. It is 64 entries long.
-There are also 4 registers, which are like RAM but can be accessed directly.
+There are also 4 registers, which are like RAM except that you can use them in bitwise operations and math operations directly.
 
 The following instructions deal with RAM and/or registers;
 
